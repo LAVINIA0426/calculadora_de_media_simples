@@ -1,0 +1,86 @@
+body{
+    background-image: linear-gradient(to right, #02A9A2, #015472);
+    padding: 20px;
+    display: block;
+    align-items: center;
+    justify-content: space-between;
+}
+
+img{
+    height: 100px;
+    width: 100px;
+}
+#img_cha{
+    margin-left: 200px;
+}
+
+#img_cal{
+    margin-right: 200px;
+}
+header{
+    justify-content: space-between;
+    text-align: center;
+    color: #ffff;
+    display: flex;
+    padding: auto;
+}
+
+h1{
+    display: inline;
+    font-size: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+}
+
+section{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    max-width: 700px;
+    margin: auto;
+}
+#inputs, #div_resultado {
+    background-color: #F2FEFE;
+    width: 300px;
+    box-sizing: border-box;
+    padding: 5px;
+    border-radius: 15px;
+    margin: 40px;
+}
+#div_resultado{
+    width: 300px;
+}
+
+label{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #015472;
+    font-weight: 600;
+}
+input{
+    text-align: center;
+    margin: 10px auto;
+    width: 200px;
+    height: 30px;
+}
+
+#calcular{
+    height: 30px;
+    width: 120px;
+    background-image: linear-gradient(to left,#015472,#02A9A2);
+    color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+    border-style: none;
+    border-radius: 10px;
+}
+
+#calcular:hover{
+    cursor: pointer;
+}
+h3{
+    font-size: 30px;
+    color: #015472;
+}
+h2{
+    font-size: 20px;
+    color: #015472;
+}

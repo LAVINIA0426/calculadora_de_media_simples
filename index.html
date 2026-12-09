@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Aprovação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+            <div id="img_cha">
+                <img src="./midia/graduate-hat (1).png"alt="chapéu" id="chapeu">
+            </div>
+            <h1>CALCULADORA DO ESTUDANTE</h1>
+            <div id="img_cal">
+                <img src="./midia/calculator (1).png" alt="calculadora" id="calculadora">
+            </div>
+        </header>
+
+        <section>
+            <form action="submit">
+                <div id="inputs">
+                    <h3>NOTAS</h3>
+                    <label for="nota1">Primeira Nota</label><br>
+                    <input type="number" name="nota1" id="nota1"><br>
+                    <label for="nota2">Segunda Nota</label><br>
+                    <input type="number" name="nota2" id="nota2"><br>
+                    <input type="button" value="Calcular" id="calcular" onclick="clicar()">
+            </div>
+        </form>
+            <div id="div_resultado">
+                <h3>RESULTADOS</h3>
+                <h2>GRADE FINAL</h2>
+                <h3 id="h3_resultado"></h3>
+                <p id="resultado"></p>
+            </div>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
